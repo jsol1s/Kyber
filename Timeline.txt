@@ -1,0 +1,4 @@
+11/5
+
+Today marks the day we begin working on Kyber, a online 3d modeling tool built for car nerds.
+Software engineers Juan Solis and Miguel Lara will be working on this project.
